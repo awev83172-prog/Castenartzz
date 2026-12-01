@@ -469,13 +469,15 @@ document.addEventListener("DOMContentLoaded", () => {
       const grid = section.querySelector(".video-grid");
       project.videos.forEach((item,index) => {
         const [title,description,src,poster,url] = item;
+        const videoUrl = String(url || "").trim();
+        const hasVideoUrl = /^https?:\/\//i.test(videoUrl);
         const card = document.createElement("article");
         card.className = "video-card";
         card.innerHTML = `<div class="video-frame">
          <video class="portfolio-video" controls muted playsinline loop preload="none" ${poster ? `poster="${poster}"` : ""} data-src="${src}" aria-label="${title}"></video>
           <div class="video-placeholder"><span class="play-mark">▶</span><span>Video loading...</span></div>
           <span class="video-label">UGC FILM · ${String(index+1).padStart(2,"0")}</span>
-        </div><div class="video-copy"><p class="eyebrow">${project.tag}</p><h4>${title}</h4><p>${description}</p><a class="text-link" href="${url}" ${url !== "#" ? 'target="_blank" rel="noopener noreferrer"' : ""}>${url === "#" ? "Add video link" : "Watch on TikTok"} <span>↗</span></a></div>`;
+        </div><div class="video-copy"><p class="eyebrow">${project.tag}</p><h4>${title}</h4><p>${description}</p><a class="text-link" href="${hasVideoUrl ? videoUrl : "#"}" ${hasVideoUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>${hasVideoUrl ? "Watch on TikTok" : "Add video link"} <span>↗</span></a></div>`;
         grid.appendChild(card);
       });
       projects.appendChild(section);
