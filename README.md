@@ -420,6 +420,7 @@ document.addEventListener("DOMContentLoaded", () => {
       ["Keyframe Creator Talk","A simple, natural video of the creator sharing thoughts and speaking directly to the audience.","keyframe-3.mp4","photo_2026-10-28_07-15-43.jpg","https://vt.tiktok.com/ZSgXHb3cD/"]
     {
 {
+{
   brand: "BlogsEo",
   name: "BlogsEo",
   tag: "TIKTOK · BLOGSEO",
@@ -429,23 +430,24 @@ document.addEventListener("DOMContentLoaded", () => {
       "A simple look at how SEO tools and blog content can help improve a website’s visibility and reach more people online.",
       "Blog Seo 1.mp4",
       "",
-      "https://vt.tiktok.com/ZSsSx12BV/"
+      "https://www.tiktok.com/@castenthecryptoguy?_r=1&_t=ZS-9BlEcL6QH9oz"
     ],
     [
       "AI-Powered SEO Workflow",
       "A quick look at how Claude and BlogSEO can work together to connect a website and help bring in more organic traffic.",
       "Blog Seo 2.mp4",
       "",
-      "https://vt.tiktok.com/ZSsSxjBLs/"
+      "https://www.tiktok.com/@castenthecryptoguy?_r=1&_t=ZS-9BlEcL6QH9oz"
     ],
     [
       "Blog SEO Integration Guide",
       "A simple walkthrough showing how to connect BlogSEO to your website and use its tools to improve your site's SEO.",
       "Blog Seo 3.mp4",
       "",
-      "https://vt.tiktok.com/ZSsSxQB9J/"
+      "https://www.tiktok.com/@castenthecryptoguy?_r=1&_t=ZS-9BlEcL6QH9oz"
     ]
   ]
+},
 },
 
   // YOUTUBE / WEB3 VIDEOS — local MP4 files, using the same setup as UGC.
