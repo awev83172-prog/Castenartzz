@@ -452,9 +452,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // YOUTUBE / WEB3 VIDEOS — local MP4 files, using the same setup as UGC.
   // Keep these MP4 files beside home.html, or change the paths to match your folders.
   const youtubeData = [
-    {title:"How to Bridge $MNT to Solana",description:"Here's how to move MNT to Solana, connect your wallet, set up the transfer, and finish moving your funds across chains..",src:"maple 1.mp4",link:"https://youtu.be/VcnRtxz3dMo?si=ONtKtmnYeWzLp-kK"},
+    {title:"How to Bridge $MNT to Solana",description:"Here's how to move MNT to Solana, connect your wallet, set up the transfer, and finish moving your funds across chains..",src:"eth-1.mp4",link:"https://youtu.be/VcnRtxz3dMo?si=ONtKtmnYeWzLp-kK"},
     {title:"How mETH Works: The Simplest Liquid Staking Explanation",description:"Here's a simple explanation of mETH, liquid staking, and how you can keep using your staked Ethereum while earning rewards..",src:"menth-1.mp4",link:"https://youtu.be/ffXX0XsHFws?si=5srS1MZHA4FLBBU3"},
-    {title:"Mystery Gift with Casten (2025)",description:"Surprising people with unexpected gifts, capturing genuine reactions, joyful moments and meaningful street encounters.",src:"eth-1.mp4",link:"https://youtu.be/1ZtdEMiOBYs?si=F4ViRXcw9Bp6RxIa "}
+    {title:"Mystery Gift with Casten (2025)",description:"Surprising people with unexpected gifts, capturing genuine reactions, joyful moments and meaningful street encounters.",src:"maple 1.mp4",link:"https://youtu.be/1ZtdEMiOBYs?si=F4ViRXcw9Bp6RxIa "}
   ];
 
   // Build UGC cards.
