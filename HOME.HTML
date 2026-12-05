@@ -340,7 +340,7 @@ footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted2);font-
 <body>
 <header class="site-header"><div class="container nav-wrap">
 <a class="brand" href="#home"><img src="logo.png" alt="CA Logo"><span class="brand-name"><span class="casten">CASTEN</span><span class="artzz">ARTZZ</span></span></a>
-<nav class="nav-links" id="mainNav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+<nav class="nav-links" id="mainNav" aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="contact.html">Contact</a></nav>
 <a class="nav-cta" href="#contact">LET'S TALK ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
 </div></header>
 <main>
