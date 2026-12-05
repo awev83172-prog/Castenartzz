@@ -109,6 +109,11 @@ h1,h2,h3,h4,p{margin-top:0}
 .video-copy>p:not(.eyebrow){min-height:66px;color:var(--muted);font-size:.82rem;line-height:1.7}
 .text-link{display:inline-flex;gap:9px;align-items:center;color:var(--gold);font-size:.82rem;font-weight:700;border-bottom:1px solid rgba(217,166,83,.4);padding-bottom:5px}
 .text-link:hover{color:var(--goldlight)}
+.link-icon{width:16px;height:16px;display:inline-block;flex:0 0 16px;vertical-align:middle}
+.btn .link-icon{width:18px;height:18px;flex-basis:18px}
+.social-links a{display:inline-flex;align-items:center;gap:8px}
+.creator-channel-cta .link-icon{width:15px;height:15px;flex-basis:15px}
+
 
 /* YouTube embeds use the same portrait frame and scroll-play behaviour as UGC. */
 .youtube-player{position:absolute;inset:0;width:100%;height:100%;background:#111316}
@@ -345,7 +350,7 @@ footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted2);font-
 </div></header>
 <main>
 <section class="hero" id="home"><div class="container hero-grid">
-<div class="hero-copy reveal"><p class="eyebrow">VIDEO CREATOR &nbsp;·&nbsp; UGC CREATOR</p><h1>I'm <span>Casten</span><br>Artzz.</h1><p class="hero-subtitle">Content that feels real. Stories that connect.</p><p class="hero-description">I'm a video content creator and UGC creator making natural, engaging videos for brands, products and digital platforms — from talking head videos and product demos to explainers and short form content.</p><div class="hero-actions"><a class="btn btn-primary" href="#work">Explore My Work <span>↗</span></a><a class="btn btn-outline" href="contact.html">Work With Me</a></div></div>
+<div class="hero-copy reveal"><p class="eyebrow">VIDEO CREATOR &nbsp;·&nbsp; UGC CREATOR</p><h1>I'm <span>Casten</span><br>Artzz.</h1><p class="hero-subtitle">Content that feels real. Stories that connect.</p><p class="hero-description">I'm a video content creator and UGC creator making natural, engaging videos for brands, products and digital platforms — from talking head videos and product demos to explainers and short form content.</p><div class="hero-actions"><a class="btn btn-primary" href="#work">Explore My Work <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a><a class="btn btn-outline" href="contact.html">Work With Me</a></div></div>
 <div class="hero-visual reveal"><div class="portrait-frame"><img src="castimg.jpg" alt="Portrait of Casten Artzz" onerror="this.style.display='none'"></div><div class="portrait-tag">VIDEO CREATOR · UGC</div><span class="hero-index">CREATIVE PORTFOLIO — 2026</span></div>
 </div></section>
 <div class="container"><div class="stats"><div class="stat"><strong>UGC</strong><span>Creator led content</span></div><div class="stat"><strong>Short form</strong><span>Social-first videos</span></div><div class="stat"><strong>Brand</strong><span>Storytelling &amp; content</span></div></div></div>
@@ -377,7 +382,7 @@ footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted2);font-
     <h4>CASTEN ARTZZ</h4>
     <p>Web3, blockchain education, conversations and creator content.</p>
   </div>
-  <a class="creator-channel-cta" href="https://www.youtube.com/channel/UCwpY7D3iYc_P6zUyoSkO6MQ" target="_blank" rel="noopener noreferrer">View YouTube Channel <span>↗</span></a>
+  <a class="creator-channel-cta" href="https://www.youtube.com/channel/UCwpY7D3iYc_P6zUyoSkO6MQ" target="_blank" rel="noopener noreferrer">View YouTube Channel <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a>
 </div>
 <div class="video-grid" id="youtubeProjects"></div>
 </div></div>
@@ -394,13 +399,33 @@ footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted2);font-
 <article class="service-card"><span class="service-number">07</span><h3>Social Media Content</h3><p>Platform aware content shaped around how people discover and watch videos.</p><span class="service-arrow">↗</span></article>
 <article class="service-card"><span class="service-number">08</span><h3>Hosting &amp; AMAs</h3><p>Conversational hosting for online sessions, AMAs and community content.</p><span class="service-arrow">↗</span></article>
 </div></div></section>
-<section class="section contact-section" id="contact"><div class="container contact-inner reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something <span>worth watching.</span></h2><p>Have a product to introduce, a story to tell or a campaign to bring to life? Let's talk.</p><div class="contact-actions"><a class="btn btn-primary" href="contact.html">Work With Me <span>↗</span></a><a class="btn btn-outline" href="#work">View Projects</a></div><div class="social-links"><a href="https://www.tiktok.com/@castenthecryptoguy?_r=1&_t=ZS-9By4o3pT36P" target="_blank" rel="noopener noreferrer">TikTok ↗</a><a href="https://www.youtube.com/channel/UCwpY7D3iYc_P6zUyoSkO6MQ" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://x.com/castanoartzz?s=21" target="_blank" rel="noopener noreferrer">X / Twitter ↗</a></div></div></section>
+<section class="section contact-section" id="contact"><div class="container contact-inner reveal"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's make something <span>worth watching.</span></h2><p>Have a product to introduce, a story to tell or a campaign to bring to life? Let's talk.</p><div class="contact-actions"><a class="btn btn-primary" href="contact.html">Work With Me <span>↗</span></a><a class="btn btn-outline" href="#work">View Projects</a></div><div class="social-links"><a href="https://www.tiktok.com/@castenthecryptoguy?_r=1&_t=ZS-9By4o3pT36P" target="_blank" rel="noopener noreferrer">TikTok <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.5v13.67a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 1 1 2.9-2.9c0-.2-.02-.4-.05-.6V11.5a6.4 6.4 0 1 0 3.55 5.74V9.8a8.3 8.3 0 0 0 4.85 1.56V7.87a4.8 4.8 0 0 1-1.08-.12Z"/></svg></a><a href="https://www.youtube.com/channel/UCwpY7D3iYc_P6zUyoSkO6MQ" target="_blank" rel="noopener noreferrer">YouTube <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg></a><a href="https://x.com/castanoartzz?s=21" target="_blank" rel="noopener noreferrer">X / Twitter <svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></a></div></div></section>
 </main>
 <footer><div class="container footer-inner"><div>© <span id="year"></span> Casten Artzz. All rights reserved.</div><span>Made with intention.</span></div></footer>
 <script>
 document.addEventListener("DOMContentLoaded", () => {
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
+
+  // Consistent SVG icons: avoids platform-dependent emoji rendering on phones.
+  const linkIcon = (type) => {
+    const icons = {
+      arrow: '<svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>',
+      tiktok: '<svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.5v13.67a2.9 2.9 0 0 1-2.9 2.9 2.9 2.9 0 1 1 2.9-2.9c0-.2-.02-.4-.05-.6V11.5a6.4 6.4 0 1 0 3.55 5.74V9.8a8.3 8.3 0 0 0 4.85 1.56V7.87a4.8 4.8 0 0 1-1.08-.12Z"/></svg>',
+      youtube: '<svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>',
+      instagram: '<svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>',
+      x: '<svg class="link-icon" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg>'
+    };
+    return icons[type] || icons.arrow;
+  };
+  const iconForUrl = (url) => {
+    const value = String(url || "").toLowerCase();
+    if (value.includes("tiktok.com")) return linkIcon("tiktok");
+    if (value.includes("youtube.com") || value.includes("youtu.be")) return linkIcon("youtube");
+    if (value.includes("instagram.com")) return linkIcon("instagram");
+    if (value.includes("x.com") || value.includes("twitter.com")) return linkIcon("x");
+    return linkIcon("arrow");
+  };
 
   // UGC PROJECT DATA — keep video files in the same folder as this HTML.
   const projectData = [
@@ -477,7 +502,7 @@ document.addEventListener("DOMContentLoaded", () => {
          <video class="portfolio-video" controls muted playsinline loop preload="none" ${poster ? `poster="${poster}"` : ""} data-src="${src}" aria-label="${title}"></video>
           <div class="video-placeholder"><span class="play-mark">▶</span><span>Video loading...</span></div>
           <span class="video-label">UGC FILM · ${String(index+1).padStart(2,"0")}</span>
-        </div><div class="video-copy"><p class="eyebrow">${project.tag}</p><h4>${title}</h4><p>${description}</p><a class="text-link" href="${hasVideoUrl ? videoUrl : "#"}" ${hasVideoUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>${hasVideoUrl ? "Watch on TikTok" : "Add video link"} <span>↗</span></a></div>`;
+        </div><div class="video-copy"><p class="eyebrow">${project.tag}</p><h4>${title}</h4><p>${description}</p><a class="text-link" href="${hasVideoUrl ? videoUrl : "#"}" ${hasVideoUrl ? 'target="_blank" rel="noopener noreferrer"' : ""}>${hasVideoUrl ? "Watch on TikTok" : "Add video link"} ${hasVideoUrl ? iconForUrl(videoUrl) : linkIcon("arrow")}</a></div>`;
         grid.appendChild(card);
       });
       projects.appendChild(section);
@@ -496,7 +521,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <video class="portfolio-video youtube-video-controls" controls muted playsinline loop preload="none" data-src="${video.src}" aria-label="${video.title}"></video>
         <div class="video-placeholder"><span class="play-mark">▶</span><span>Video loading...</span></div>
         <span class="video-label">WEB3 VIDEO · ${String(index+1).padStart(2,"0")}</span>
-      </div><div class="video-copy"><p class="eyebrow">YOUTUBE · WEB3 CREATOR</p><h4>${video.title}</h4><p>${video.description}</p>${safeLink ? `<a class="text-link" href="${video.link}" target="_blank" rel="noopener noreferrer">Watch on YouTube <span>↗</span></a>` : ""}</div>`;
+      </div><div class="video-copy"><p class="eyebrow">YOUTUBE · WEB3 CREATOR</p><h4>${video.title}</h4><p>${video.description}</p>${safeLink ? `<a class="text-link" href="${video.link}" target="_blank" rel="noopener noreferrer">Watch on YouTube ${iconForUrl(video.link)}</a>` : ""}</div>`;
       youtubeContainer.appendChild(card);
     });
   }
